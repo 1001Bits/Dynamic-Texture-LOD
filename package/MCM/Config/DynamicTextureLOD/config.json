@@ -1,0 +1,98 @@
+{
+    "modName": "DynamicTextureLOD",
+    "displayName": "Dynamic Texture LOD",
+    "minMcmVersion": 1,
+    "content": [
+        {
+            "text": "Dynamic Texture LOD",
+            "type": "section"
+        },
+        {
+            "type": "spacer"
+        },
+        {
+            "id": "bEnabled:General",
+            "text": "Mod enabled",
+            "type": "switcher",
+            "help": "Turns texture management on or off.",
+            "valueOptions": {
+                "sourceType": "ModSettingBool"
+            }
+        },
+        {
+            "id": "iTextureLimit:General",
+            "text": "Texture size limit",
+            "type": "dropdown",
+            "help": "Keeps every texture at or below this size at all times to save video memory. A larger size or Off applies to textures as they load again.",
+            "valueOptions": {
+                "sourceType": "ModSettingInt",
+                "options": [
+                    "Off",
+                    "2K",
+                    "1K",
+                    "512"
+                ]
+            }
+        },
+        {
+            "id": "iStartLoweringMB:General",
+            "text": "Start lowering at (MB left)",
+            "type": "slider",
+            "help": "How much video memory is left when the mod starts lowering textures.",
+            "valueOptions": {
+                "min": 100,
+                "max": 1000,
+                "step": 50,
+                "sourceType": "ModSettingInt"
+            }
+        },
+        {
+            "id": "iNoLowerRadius:General",
+            "text": "No lowering near the player (units)",
+            "type": "slider",
+            "help": "Objects this close to the camera always keep the game's own texture detail.",
+            "valueOptions": {
+                "min": 0,
+                "max": 1000,
+                "step": 50,
+                "sourceType": "ModSettingInt"
+            }
+        },
+        {
+            "id": "bExceptions:General",
+            "text": "Full detail for hair, grass and thin objects",
+            "type": "switcher",
+            "help": "Never lowers hair, grass, wires, fences and foliage, which lose their thin details when lowered.",
+            "valueOptions": {
+                "sourceType": "ModSettingBool"
+            }
+        },
+        {
+            "id": "bDisableInInteriors:General",
+            "text": "Disable in interiors",
+            "type": "switcher",
+            "help": "Pauses texture lowering while inside interior cells, keeping full detail indoors.",
+            "valueOptions": {
+                "sourceType": "ModSettingBool"
+            }
+        },
+        {
+            "id": "bShowOverlay:General",
+            "text": "Show performance display",
+            "type": "switcher",
+            "help": "Shows video memory use, the budget, FPS and whether the mod is on at the top of the screen.",
+            "valueOptions": {
+                "sourceType": "ModSettingBool"
+            }
+        },
+        {
+            "id": "bDevKeys:General",
+            "text": "Development keys",
+            "type": "switcher",
+            "help": "Lets F11 switch the mod on or off to compare with and without it.",
+            "valueOptions": {
+                "sourceType": "ModSettingBool"
+            }
+        }
+    ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "dynamic-texture-lod-fo4",
+  "version": "1.0.6",
+  "description": "F4SE plugin that manages texture LOD against the video memory budget (OG/NG/AE/VR)",
+  "builtin-baseline": "50c0cb48a0cf2f6fc5c7b2c0d2bafbe26d0a7ca2",
+  "dependencies": [
+    "fmt",
+    {
+      "name": "imgui",
+      "features": [ "dx11-binding" ]
+    },
+    "rapidcsv",
+    "rsm-mmio",
+    "simpleini",
+    "spdlog",
+    "xbyak"
+  ]
+}
